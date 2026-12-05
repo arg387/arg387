@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ct="http://gionkunz.github.com/chartist-js/ct" class="ct-chart-line" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="Activity Graph"><title>Activity Graph</title><rect class="graph-background" x="0" y="0" width="1200" height="350" rx="8" fill="#050608"/><g class="ct-grids"><line class="ct-grid ct-vertical" y1="302" y2="302" x1="60" x2="1166"/><line class="ct-grid ct-vertical" y1="240" y2="240" x1="60" x2="1166"/><line class="ct-grid ct-vertical" y1="178" y2="178" x1="60" x2="1166"/><line class="ct-grid ct-vertical" y1="116" y2="116" x1="60" x2="1166"/></g><g><g class="ct-series ct-series-a" ct:series-name="contributions"><path class="ct-area" d="M60,302L60,271C72.713,250.333,85.425,233.8,98.138,209C110.851,184.2,123.563,116,136.276,116C148.989,116,161.701,129.778,174.414,147C187.126,164.222,199.839,302,212.552,302C225.264,302,237.977,178,250.69,178C263.402,178,276.115,302,288.828,302C301.54,302,314.253,209,326.966,209C339.678,209,352.391,302,365.103,302C377.816,302,390.529,209,403.241,209C415.954,209,428.667,302,441.379,302C454.092,302,466.805,302,479.517,302C492.23,302,504.943,264.8,517.655,240C530.368,215.2,543.08,147,555.793,147C568.506,147,581.218,254.467,593.931,271C606.644,287.533,619.356,302,632.069,302C644.782,302,657.494,302,670.207,302C682.92,302,695.632,302,708.345,302C721.057,302,733.77,302,746.483,302C759.195,302,771.908,302,784.621,302C797.333,302,810.046,302,822.759,302C835.471,302,848.184,302,860.897,302C873.609,302,886.322,302,899.034,302C911.747,302,924.46,302,937.172,302C949.885,302,962.598,271,975.31,271C988.023,271,1000.736,302,1013.448,302C1026.161,302,1038.874,302,1051.586,302C1064.299,302,1077.011,302,1089.724,302C1102.437,302,1115.149,302,1127.862,302C1140.575,302,1153.287,302,1166,302L1166,302Z"/><path class="ct-line" d="M60,271C72.713,250.333,85.425,233.8,98.138,209C110.851,184.2,123.563,116,136.276,116C148.989,116,161.701,129.778,174.414,147C187.126,164.222,199.839,302,212.552,302C225.264,302,237.977,178,250.69,178C263.402,178,276.115,302,288.828,302C301.54,302,314.253,209,326.966,209C339.678,209,352.391,302,365.103,302C377.816,302,390.529,209,403.241,209C415.954,209,428.667,302,441.379,302C454.092,302,466.805,302,479.517,302C492.23,302,504.943,264.8,517.655,240C530.368,215.2,543.08,147,555.793,147C568.506,147,581.218,254.467,593.931,271C606.644,287.533,619.356,302,632.069,302C644.782,302,657.494,302,670.207,302C682.92,302,695.632,302,708.345,302C721.057,302,733.77,302,746.483,302C759.195,302,771.908,302,784.621,302C797.333,302,810.046,302,822.759,302C835.471,302,848.184,302,860.897,302C873.609,302,886.322,302,899.034,302C911.747,302,924.46,302,937.172,302C949.885,302,962.598,271,975.31,271C988.023,271,1000.736,302,1013.448,302C1026.161,302,1038.874,302,1051.586,302C1064.299,302,1077.011,302,1089.724,302C1102.437,302,1115.149,302,1127.862,302C1140.575,302,1153.287,302,1166,302"/><line class="ct-point graph-point-active" x1="60" y1="271" x2="60.01" y2="271" ct:value="1"><title>1 contribution on 06</title></line><line class="ct-point graph-point-active" x1="98.13793103448276" y1="209" x2="98.14793103448277" y2="209" ct:value="3"><title>3 contributions on 07</title></line><line class="ct-point graph-point-active" x1="136.27586206896552" y1="116" x2="136.2858620689655" y2="116" ct:value="6"><title>6 contributions on 08</title></line><line class="ct-point graph-point-active" x1="174.41379310344828" y1="147" x2="174.42379310344828" y2="147" ct:value="5"><title>5 contributions on 09</title></line><line class="ct-point graph-point-active" x1="250.6896551724138" y1="178" x2="250.6996551724138" y2="178" ct:value="4"><title>4 contributions on 11</title></line><line class="ct-point graph-point-active" x1="326.9655172413793" y1="209" x2="326.9755172413793" y2="209" ct:value="3"><title>3 contributions on 13</title></line><line class="ct-point graph-point-active" x1="403.2413793103449" y1="209" x2="403.2513793103449" y2="209" ct:value="3"><title>3 contributions on 15</title></line><line class="ct-point graph-point-active" x1="517.6551724137931" y1="240" x2="517.6651724137931" y2="240" ct:value="2"><title>2 contributions on 18</title></line><line class="ct-point graph-point-active" x1="555.7931034482759" y1="147" x2="555.8031034482759" y2="147" ct:value="5"><title>5 contributions on 19</title></line><line class="ct-point graph-point-active" x1="593.9310344827586" y1="271" x2="593.9410344827586" y2="271" ct:value="1"><title>1 contribution on 20</title></line><line class="ct-point graph-point-active" x1="975.3103448275863" y1="271" x2="975.3203448275863" y2="271" ct:value="1"><title>1 contribution on 30</title></line></g></g><g class="ct-labels"><text class="ct-label ct-horizontal ct-end" x="60" y="317.2" text-anchor="start"><tspan x="60" y="317.2">06</tspan></text><text class="ct-label ct-horizontal ct-end" x="174.41" y="317.2" text-anchor="start"><tspan x="174.41" y="317.2">09</tspan></text><text class="ct-label ct-horizontal ct-end" x="288.83" y="317.2" text-anchor="start"><tspan x="288.83" y="317.2">12</tspan></text><text class="ct-label ct-horizontal ct-end" x="403.24" y="317.2" text-anchor="start"><tspan x="403.24" y="317.2">15</tspan></text><text class="ct-label ct-horizontal ct-end" x="517.66" y="317.2" text-anchor="start"><tspan x="517.66" y="317.2">18</tspan></text><text class="ct-label ct-horizontal ct-end" x="632.07" y="317.2" text-anchor="start"><tspan x="632.07" y="317.2">21</tspan></text><text class="ct-label ct-horizontal ct-end" x="746.48" y="317.2" text-anchor="start"><tspan x="746.48" y="317.2">24</tspan></text><text class="ct-label ct-horizontal ct-end" x="860.9" y="317.2" text-anchor="start"><tspan x="860.9" y="317.2">27</tspan></text><text class="ct-label ct-horizontal ct-end" x="975.31" y="317.2" text-anchor="start"><tspan x="975.31" y="317.2">30</tspan></text><text class="ct-label ct-horizontal ct-end" x="1089.72" y="317.2" text-anchor="start"><tspan x="1089.72" y="317.2">03</tspan></text><text class="ct-label ct-horizontal ct-end" x="1166" y="317.2" text-anchor="start"><tspan x="1166" y="317.2">05</tspan></text><text class="ct-label ct-vertical ct-start" x="50" y="300.2" text-anchor="end"><tspan x="50" y="300.2">0</tspan></text><text class="ct-label ct-vertical ct-start" x="50" y="238.2" text-anchor="end"><tspan x="50" y="238.2">2</tspan></text><text class="ct-label ct-vertical ct-start" x="50" y="176.2" text-anchor="end"><tspan x="50" y="176.2">4</tspan></text><text class="ct-label ct-vertical ct-start" x="50" y="114.2" text-anchor="end"><tspan x="50" y="114.2">6</tspan></text></g><text class="graph-title" x="600" y="48" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">Activity Graph</text><rect class="graph-border" x="0.5" y="0.5" width="1199" height="349" rx="8" fill="none" stroke="#0000" stroke-width="1"/><style>svg {
+  overflow: hidden;
+  font-family: &#039;Segoe UI&#039;, Ubuntu, sans-serif;
+}
+.ct-label {
+  fill: #ffffff;
+  color: #ffffff;
+  font-size: 11px;
+  font-family: &#039;Segoe UI&#039;, Ubuntu, sans-serif;
+}
+.ct-grid {
+  stroke: #ffffff;
+  stroke-opacity: 0.18;
+  stroke-dasharray: 4 6;
+}
+.ct-line {
+  fill: none;
+  stroke: #3572a5;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ct-point {
+  stroke: #ffffff;
+  stroke-width: 6;
+  stroke-linecap: round;
+  display: initial;
+}
+.ct-area {
+  fill: #3572a5;
+  fill-opacity: 0.22;
+  display: initial;
+}
+.ct-bar {
+  stroke: #ffffff;
+  stroke-width: 24;
+  stroke-linecap: butt;
+}
+.ct-point.graph-point-empty, .ct-bar.graph-point-empty {
+  opacity: 0.28;
+}
+.graph-title {
+  font-family: &#039;Segoe UI&#039;, Ubuntu, sans-serif;
+}
+.ct-line {
+  stroke-dasharray: 5000;
+  stroke-dashoffset: 5000;
+  animation: activity-line-draw 6000ms ease-in-out forwards;
+}
+.ct-point {
+  animation: activity-mark-appear 700ms ease-out both;
+}
+@keyframes activity-line-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes ct-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes activity-mark-appear {
+  from {
+    opacity: 0.15;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ct-line,
+  .ct-point,
+  .ct-bar {
+    animation: none;
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+}</style></svg>
